@@ -1,0 +1,111 @@
+output_dir: .
+work_dir: ../nsfc_work_compare
+pdf_render_dpi: 140
+similarity_threshold: 0.95
+
+references:
+  math: data/raw/数学学报_基于基金委数学学科青年...的统计分析.pdf
+  stats: data/raw/数理统计与管理_关于国家...的统计分析——基于...申请资助数据的研究(1).pdf
+
+crop_manifest:
+  - name: figure_01_overall
+    reference: math
+    page: 3
+    box: [0.275, 0.652, 0.735, 0.818]
+  - name: figure_02_discipline
+    reference: math
+    page: 4
+    box: [0.245, 0.332, 0.775, 0.548]
+  - name: figure_03_gender
+    reference: math
+    page: 5
+    box: [0.270, 0.073, 0.735, 0.263]
+  - name: figure_04_985
+    reference: math
+    page: 5
+    box: [0.285, 0.646, 0.748, 0.829]
+  - name: figure_05_985_gender_panels
+    reference: math
+    page: 6
+    box: [0.238, 0.268, 0.760, 0.805]
+  - name: figure_06_age_distribution
+    reference: math
+    page: 7
+    box: [0.185, 0.356, 0.825, 0.575]
+  - name: figure_07_age_gender_rate
+    reference: math
+    page: 8
+    box: [0.300, 0.068, 0.735, 0.280]
+  - name: math_figure_08_age_cutoff_rate
+    reference: math
+    page: 9
+    box: [0.220, 0.190, 0.742, 0.405]
+  - name: math_figure_09_first_nonfirst_rate
+    reference: math
+    page: 10
+    box: [0.178, 0.350, 0.800, 0.575]
+
+  - name: stat_figure_01_overall_trend
+    reference: stats
+    page: 3
+    box: [0.160, 0.108, 0.900, 0.355]
+  - name: stat_table_01_application_count_distribution
+    reference: stats
+    page: 4
+    box: [0.135, 0.795, 0.920, 0.905]
+  - name: stat_figure_02_application_count_distribution
+    reference: stats
+    page: 5
+    box: [0.100, 0.185, 0.940, 0.455]
+  - name: stat_table_02_survival_terms
+    reference: stats
+    page: 6
+    box: [0.105, 0.300, 0.920, 0.420]
+  - name: stat_figure_03_first_nonfirst_rate
+    reference: stats
+    page: 8
+    box: [0.145, 0.255, 0.925, 0.505]
+  - name: stat_table_03_first_year_distribution
+    reference: stats
+    page: 8
+    box: [0.140, 0.525, 0.920, 0.850]
+  - name: stat_figure_04_attempt_success_rate
+    reference: stats
+    page: 9
+    box: [0.135, 0.205, 0.940, 0.435]
+  - name: stat_table_04_first_year_km
+    reference: stats
+    page: 10
+    box: [0.150, 0.180, 0.900, 0.535]
+  - name: stat_table_05_overall_year_distribution
+    reference: stats
+    page: 10
+    box: [0.140, 0.575, 0.920, 0.870]
+  - name: stat_table_06_overall_year_km
+    reference: stats
+    page: 11
+    box: [0.150, 0.295, 0.900, 0.700]
+  - name: stat_table_07_all_applicants_km
+    reference: stats
+    page: 11
+    box: [0.220, 0.750, 0.830, 0.885]
+  - name: stat_figure_05_period_survival
+    reference: stats
+    page: 12
+    box: [0.240, 0.380, 0.825, 0.600]
+  - name: stat_table_08_period_gw
+    reference: stats
+    page: 12
+    box: [0.180, 0.880, 0.885, 0.965]
+  - name: stat_table_09_new_old_gw
+    reference: stats
+    page: 13
+    box: [0.140, 0.275, 0.925, 0.370]
+  - name: stat_figure_06_new_old_survival_2005_2012
+    reference: stats
+    page: 13
+    box: [0.210, 0.365, 0.850, 0.855]
+  - name: stat_figure_07_new_old_survival_2013_2020
+    reference: stats
+    page: 14
+    box: [0.210, 0.070, 0.850, 0.575]
